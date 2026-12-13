@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Usina Hub · análise de tendência de mercado</title>
+<meta name="description" content="Usina Hub é uma ferramenta interna de análise de tendência de mercado para o varejo online no Brasil.">
+<style>
+  :root {
+    --bg: #f7f4ee; --card: #fdfbf7; --raised: #efe9df;
+    --text: #1f1b16; --text-2: #5e554a; --muted: #7b7266;
+    --line: rgba(31, 27, 22, .08); --accent: #e0531f;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 400 16px/1.6 "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header.top { display: flex; align-items: center; gap: 12px; height: 64px; }
+  .mark { width: 28px; height: 28px; border-radius: 8px; background: var(--accent); display: grid; place-items: center; }
+  .mark svg { width: 16px; height: 16px; }
+  .brand { font-weight: 500; }
+  .top .meta { margin-left: auto; color: var(--muted); font-size: 14px; }
+
+  .hero { padding: 80px 0 48px; max-width: 720px; }
+  h1 { font-size: 40px; line-height: 1.15; font-weight: 500; letter-spacing: -.01em; margin: 0 0 16px; }
+  .lead { font-size: 18px; color: var(--text-2); margin: 0; }
+
+  h2 { font-size: 22px; font-weight: 500; margin: 0 0 8px; }
+  section { padding: 48px 0; border-top: 1px solid var(--line); }
+  .intro { color: var(--text-2); max-width: 680px; margin: 0 0 24px; }
+
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { display: grid; grid-template-columns: 220px 1fr; gap: 24px; padding: 16px 0; border-top: 1px solid var(--line); }
+  .list li:first-child { border-top: 0; padding-top: 0; }
+  .list b { font-weight: 500; }
+  .list p { margin: 0; color: var(--text-2); }
+
+  figure { margin: 0 0 40px; }
+  figure img {
+    display: block; width: 100%; height: auto; border-radius: 12px;
+    border: 1px solid var(--line); background: #fff;
+    box-shadow: 0 1px 2px rgba(31, 27, 22, .04), 0 12px 32px -16px rgba(31, 27, 22, .18);
+  }
+  figcaption { margin-top: 12px; font-size: 14px; color: var(--muted); }
+  figcaption b { color: var(--text); font-weight: 500; }
+
+  .api { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+  .api dl { margin: 0; display: grid; grid-template-columns: 200px 1fr; gap: 12px 24px; }
+  .api dt { font-weight: 500; }
+  .api dd { margin: 0; color: var(--text-2); }
+
+  footer { padding: 32px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+
+  @media (max-width: 720px) {
+    .hero { padding: 48px 0 32px; }
+    h1 { font-size: 30px; }
+    .list li, .api dl { grid-template-columns: 1fr; gap: 4px; }
+    .api dd { margin-bottom: 8px; }
+    .top .meta { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="M2 12 6 7.5l3 2.5L14 4" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <span class="brand">Usina Hub</span>
+    <span class="meta">Ferramenta interna · Brasil</span>
+  </header>
+
+  <div class="hero">
+    <h1>Saber o que o mercado vai comprar antes da procura chegar no pico.</h1>
+    <p class="lead">O Usina Hub é uma ferramenta interna de análise de tendência de mercado para o varejo online no Brasil. Ele junta sinais de busca, listas de mais vendidos e o calendário comercial brasileiro para mostrar quais produtos e categorias estão ganhando força.</p>
+  </div>
+
+  <section>
+    <h2>O que o aplicativo faz</h2>
+    <p class="intro">É um aplicativo de desktop para Windows, usado por uma equipe pequena. Tudo roda numa rotina diária, de madrugada, e o resultado fica pronto para consulta de manhã.</p>
+    <ul class="list">
+      <li><b>Ranking de produtos</b><p>Dá uma nota de 0 a 100 para cada produto acompanhado, com o motivo da nota. Entram na conta a aceleração das vendas, o volume, o preço, a estabilidade, o calendário comercial, o Google Trends e a força da categoria.</p></li>
+      <li><b>Tendências de busca</b><p>Acompanha palavras no Google Trends Brasil e compara a última semana com as quatro anteriores, separando o que está subindo do que está caindo.</p></li>
+      <li><b>Calendário comercial</b><p>Mapeia as datas que movem o consumo no Brasil (Natal, 13º salário, férias escolares, volta às aulas, datas duplas do e-commerce) e mostra quais categorias cada data puxa e quando começa o período de compras.</p></li>
+      <li><b>Pesquisa de mercado</b><p>Lê listas públicas de mais vendidos por categoria, o autocompletar de busca e a demanda global de cada produto, e usa isso para confirmar ou descartar uma tendência.</p></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Telas do aplicativo</h2>
+    <p class="intro">Prints do aplicativo em funcionamento, com dados de teste.</p>
+    <figure>
+      <img src="img/tendencias.png" alt="Tela de tendências de busca, com palavras acompanhadas, gráfico das últimas semanas e variação semana contra mês" width="2560" height="1800" loading="lazy">
+      <figcaption><b>Tendências de busca.</b> Cada palavra mostra a curva recente e quanto subiu ou caiu na semana.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/calendario.png" alt="Tela do calendário comercial, com as datas dos próximos meses, período de compras e categorias puxadas" width="2560" height="1640" loading="lazy">
+      <figcaption><b>Calendário comercial.</b> As datas dos próximos meses, o período de compras de cada uma e as categorias que ela movimenta.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/mercado.png" alt="Tela de pesquisa de mercado, com as fontes consultadas e as listas de mais vendidos lidas" width="2560" height="1520" loading="lazy">
+      <figcaption><b>Pesquisa de mercado.</b> As fontes consultadas por dia e as listas de mais vendidos por categoria.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Como vamos usar a API do Mercado Livre</h2>
+    <p class="intro">O Mercado Livre entra como mais uma fonte de leitura na pesquisa de mercado: saber o que mais vende em cada categoria no Brasil.</p>
+    <div class="api">
+      <dl>
+        <dt>O que lemos</dt><dd>Árvore de categorias, mais vendidos por categoria e dados públicos dos anúncios mais bem colocados (título, preço e quantidade vendida).</dd>
+        <dt>Tipo de acesso</dt><dd>Somente leitura. O aplicativo não publica anúncios, não vende, não responde perguntas e não mexe em pedidos.</dd>
+        <dt>Dados de pessoas</dt><dd>Nenhum. Não pedimos login de usuários do Mercado Livre e não acessamos dados de compradores ou vendedores.</dd>
+        <dt>Volume</dt><dd>Baixo. Uma rodada por dia, de madrugada, com algumas centenas de chamadas no máximo, espaçadas e com cache de um dia.</dd>
+        <dt>Quem usa</dt><dd>Só a nossa equipe, dentro do aplicativo. Os dados não são revendidos nem expostos ao público.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>Usina Hub · ferramenta interna de análise de tendência de mercado · Brasil</footer>
+</div>
+</body>
+</html>
